@@ -1,12 +1,12 @@
 # Hi, I'm Saif Eddine Benkelfat 👋
 
-### Software Engineer | Backend Developer
+### Software Engineer | Backend Developer | Python
 
-I'm interested in software engineering, backend development, and building reliable, maintainable software solutions.
+I'm a Software Engineer focused on backend development, software architecture, and building reliable software applications.
 
-My focus is on designing backend systems, developing RESTful APIs, database management, software architecture, and applying software engineering principles to real-world projects.
+My main interests include designing backend systems, developing RESTful APIs, database engineering, authentication and authorization, and integrating Machine Learning solutions into practical applications.
 
-I also have an interest in Agile methodologies and software project management.
+I enjoy applying software engineering principles to real-world projects and continuously improving my technical skills.
 
 ---
 
@@ -19,12 +19,14 @@ I also have an interest in Agile methodologies and software project management.
 
 ### Backend Development
 - FastAPI
+- Flask
 - REST API Development
 - Pydantic
 - API Integration
 
 ### Database & ORM
 - PostgreSQL
+- SQLite
 - SQLAlchemy
 - Alembic
 - Database Design
@@ -32,42 +34,70 @@ I also have an interest in Agile methodologies and software project management.
 
 ### Authentication & Security
 - JWT Authentication
+- Access & Refresh Tokens
 - Argon2 Password Hashing
 - Authentication & Authorization
 - Role-Based Access Control (RBAC)
+
+### Machine Learning & AI
+- Scikit-learn
+- Pandas
+- NumPy
+- Machine Learning Model Training
+- Model Evaluation
+- Model Integration
+- Model Monitoring
 
 ### Software Engineering
 - Object-Oriented Programming (OOP)
 - Design Patterns
 - Data Structures & Algorithms
-- Unit Testing
+- Unit & Integration Testing
 - Software Architecture
 - Separation of Concerns
 
-### Frontend Development
-- HTML5
-- CSS3
-- JavaScript
-- React
-
-### Version Control & Tools
+### DevOps & Tools
+- Docker
+- Docker Compose
 - Git
 - GitHub
 - Branching & Merging
 
-### Project Management & Methodologies
+### Methodologies
 - Agile Methodology
 - Software Project Management
 
 ---
 
-##  Projects
+## 🚀 Projects
 
-### 1. Exam Management System
+### 1. Insurance Fraud Prediction
 
-A university examination management system focused on organizing and managing examination-related processes.
+A Machine Learning web application that predicts potential insurance claim fraud using a trained Decision Tree classifier.
 
-Technologies:
+**Technologies:**
+- Python
+- Scikit-learn
+- Pandas & NumPy
+- Flask
+- SQLite
+- Docker & Docker Compose
+
+**Key Features:**
+- Machine Learning model training and evaluation.
+- Interactive web interface for submitting insurance claim data.
+- Fraud prediction with model probability estimates.
+- Prediction request logging.
+- Monitoring dashboard with statistics and processing time.
+- Dockerized application with persistent monitoring data.
+
+**Project:** [Insurance Fraud Prediction](https://github.com/benkelfat-saifeddine/insurance-fraud-prediction)
+
+### 2. Exam Management System
+
+A university examination management system focused on organizing examination-related processes.
+
+**Technologies:**
 - Python
 - FastAPI
 - PostgreSQL
@@ -77,31 +107,31 @@ Technologies:
 - JWT
 - Argon2
 
-Backend Development:
+**Backend Contributions:**
 - Database design and management.
 - Authentication and authorization.
 - Role-Based Access Control (RBAC).
 - JWT access and refresh token management.
 - Backend API development.
 
-Status: Under Development.
+**Status:** Under Development.
 
-### 2. DevFlow AI
+### 3. DevFlow AI
 
 A personal project focused on project and task management with AI-assisted planning.
 
-Planned Technologies:
+**Planned Technologies:**
 - Python
 - FastAPI
 - PostgreSQL
 - SQLAlchemy
 - AI Model Integration
 
-Current Progress:
+**Current Progress:**
 - Initial backend setup.
 - Database connection configuration.
 
-Status: Early Development.
+**Status:** Early Development.
 
 ---
 
@@ -111,9 +141,11 @@ Status: Early Development.
 - Software Architecture
 - API Design and Development
 - Database Engineering
-- Artificial Intelligence Integration
+- Machine Learning Engineering
+- AI Integration
+- AI Agents
+- Docker and Application Deployment
 - Agile Software Development
-- Software Project Management
 
 ---
 
@@ -124,4 +156,4 @@ Status: Early Development.
 
 ---
 
-Building, learning, and improving through real-world software engineering projects.
+Building practical projects, solving engineering problems, and continuously improving.
